@@ -1,0 +1,28 @@
+# Build files
+build/
+cmake-build-*/
+
+# Compiled files
+*.exe
+*.dll
+*.so
+*.a
+*.o
+*.obj
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Generated ciphertext/plaintext files
+encrypted_*.txt
+decrypted_*.txt
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
